@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Scoreboard Basket</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="team">
+            <h3 id="hHome">HOME</h3>
+            <div class="display-one"><p id="tab1">0</p></div>
+            <button class="btn" onclick="add1Home()">+1</button>
+            <button class="btn" onclick="add2Home()">+2</button>
+            <button class="btn" onclick="add3Home()">+3</button>
+        </div>
+
+        <button class="btn-reset" onclick="resetAll()">RESET ALL</button>
+
+        <div class="team">
+            <h3 id="hGuest">GUEST</h3>
+            <div class="display-two"><p id="tab2">0</p></div>
+            <button class="btn" onclick="add1Guest()">+1</button>
+            <button class="btn" onclick="add2Guest()">+2</button>
+            <button class="btn" onclick="add3Guest()">+3</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
